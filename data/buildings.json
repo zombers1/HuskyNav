@@ -1,0 +1,218 @@
+[
+  {
+    "id": "hbl",
+    "name": "Homer Babbidge Library",
+    "abbreviation": "HBL",
+    "aliases": [
+      "Homer D. Babbidge Library"
+    ],
+    "category": "library",
+    "latitude": 41.8066241,
+    "longitude": -72.2517822,
+    "access_node_id": "5921683245",
+    "access_latitude": 41.8063928,
+    "access_longitude": -72.2520639,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/31432672",
+      "access_node": "OpenStreetMap node/5921683245",
+      "access": "Mapped OSM footway beside the building; doorway not verified",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "su",
+    "name": "Student Union",
+    "abbreviation": "SU",
+    "aliases": [],
+    "category": "other",
+    "latitude": 41.8070998,
+    "longitude": -72.2547111,
+    "access_node_id": "5919224837",
+    "access_latitude": 41.8070051,
+    "access_longitude": -72.2543356,
+    "entrance": {
+      "latitude": 41.8070051,
+      "longitude": -72.2543356,
+      "osm_node_id": "5919224837"
+    },
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/31545256",
+      "access_node": "OpenStreetMap node/5919224837",
+      "access": "OSM entrance=main on building outline, connected to mapped footway",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "chm",
+    "name": "Chemistry Building",
+    "abbreviation": "CHM",
+    "aliases": [],
+    "category": "academic",
+    "latitude": 41.8107875,
+    "longitude": -72.2538972,
+    "access_node_id": "7246498260",
+    "access_latitude": 41.8106863,
+    "access_longitude": -72.2539059,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/776648406",
+      "access_node": "OpenStreetMap node/7246498260",
+      "access": "Mapped OSM sidewalk beside the building; doorway not verified",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "busn",
+    "name": "School of Business",
+    "abbreviation": "BUSN",
+    "aliases": [],
+    "category": "academic",
+    "latitude": 41.8059134,
+    "longitude": -72.2535268,
+    "access_node_id": "2384438241",
+    "access_latitude": 41.8059389,
+    "access_longitude": -72.2535503,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/627038780",
+      "access_node": "OpenStreetMap node/2384438241",
+      "access": "Mapped OSM sidewalk beside the building; doorway not verified",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "aust",
+    "name": "Philip E. Austin Building",
+    "abbreviation": "AUST",
+    "aliases": [],
+    "category": "academic",
+    "latitude": 41.8104388,
+    "longitude": -72.2511563,
+    "access_node_id": "5780543010",
+    "access_latitude": 41.8106546,
+    "access_longitude": -72.2512594,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/31548751",
+      "access_node": "OpenStreetMap node/5780543010",
+      "access": "Mapped OSM footway beside the building; doorway not verified",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "rowe",
+    "name": "John W. Rowe Center for Undergraduate Education",
+    "abbreviation": "ROWE",
+    "aliases": [],
+    "category": "academic",
+    "latitude": 41.8077062,
+    "longitude": -72.2528812,
+    "access_node_id": "6768413131",
+    "access_latitude": 41.8077621,
+    "access_longitude": -72.2530752,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/31549135",
+      "access_node": "OpenStreetMap node/6768413131",
+      "access": "Mapped OSM sidewalk beside the building; doorway not verified",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "mrh",
+    "name": "Brien McMahon Residence Hall",
+    "abbreviation": "MRH",
+    "aliases": [],
+    "category": "residence",
+    "latitude": 41.803597,
+    "longitude": -72.2525035,
+    "access_node_id": "5444367310",
+    "access_latitude": 41.8037966,
+    "access_longitude": -72.2524341,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/566415640",
+      "access_node": "OpenStreetMap node/5444367310",
+      "access": "Mapped OSM sidewalk beside the building; mapped doorway lies on a disconnected path spur",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "northwest-dining",
+    "name": "Northwest Dining Hall",
+    "abbreviation": null,
+    "aliases": [],
+    "category": "dining",
+    "latitude": 41.8114557,
+    "longitude": -72.2597225,
+    "access_node_id": "5767014219",
+    "access_latitude": 41.8114454,
+    "access_longitude": -72.2594649,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/628639666",
+      "access_node": "OpenStreetMap node/5767014219",
+      "access": "Mapped OSM sidewalk beside the building; doorway not verified",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "src",
+    "name": "Student Recreation Center",
+    "abbreviation": "SRC",
+    "aliases": [],
+    "category": "recreation",
+    "latitude": 41.805172,
+    "longitude": -72.2523594,
+    "access_node_id": "7252155512",
+    "access_latitude": 41.8054152,
+    "access_longitude": -72.252725,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/566462784",
+      "access_node": "OpenStreetMap node/7252155512",
+      "access": "Mapped OSM footway beside the building; mapped doorway lies on a disconnected path spur",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  },
+  {
+    "id": "wcb",
+    "name": "Wilbur Cross Building",
+    "abbreviation": "WCB",
+    "aliases": [],
+    "category": "other",
+    "latitude": 41.8091778,
+    "longitude": -72.2517854,
+    "access_node_id": "5457412753",
+    "access_latitude": 41.8091721,
+    "access_longitude": -72.2522105,
+    "entrance": null,
+    "source": {
+      "names": "UConn Storrs campus map (2024-09-04)",
+      "name_url": "https://uconn.edu/wp-content/uploads/2024/09/11X17-PrintedMap-090424_FY2024.pdf",
+      "geometry": "OpenStreetMap way/31529222",
+      "access_node": "OpenStreetMap node/5457412753",
+      "access": "Mapped OSM sidewalk beside the building; doorway not verified",
+      "osm_timestamp": "2026-12-02T20:47:15Z"
+    }
+  }
+]

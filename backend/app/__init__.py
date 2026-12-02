@@ -1,0 +1,1 @@
+"""HuskyNav backend."""

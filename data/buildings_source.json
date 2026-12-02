@@ -1,0 +1,103 @@
+[
+  {
+    "id": "hbl",
+    "name": "Homer Babbidge Library",
+    "abbreviation": "HBL",
+    "aliases": ["Homer D. Babbidge Library"],
+    "category": "library",
+    "osm_way_id": 31432672,
+    "access_node_id": 5921683245,
+    "access_note": "Mapped OSM footway beside the building; doorway not verified"
+  },
+  {
+    "id": "su",
+    "name": "Student Union",
+    "abbreviation": "SU",
+    "aliases": [],
+    "category": "other",
+    "osm_way_id": 31545256,
+    "access_node_id": 5919224837,
+    "entrance_node_id": 5919224837,
+    "access_note": "OSM entrance=main on building outline, connected to mapped footway"
+  },
+  {
+    "id": "chm",
+    "name": "Chemistry Building",
+    "abbreviation": "CHM",
+    "aliases": [],
+    "category": "academic",
+    "osm_way_id": 776648406,
+    "access_node_id": 7246498260,
+    "access_note": "Mapped OSM sidewalk beside the building; doorway not verified"
+  },
+  {
+    "id": "busn",
+    "name": "School of Business",
+    "abbreviation": "BUSN",
+    "aliases": [],
+    "category": "academic",
+    "osm_way_id": 627038780,
+    "access_node_id": 2384438241,
+    "access_note": "Mapped OSM sidewalk beside the building; doorway not verified"
+  },
+  {
+    "id": "aust",
+    "name": "Philip E. Austin Building",
+    "abbreviation": "AUST",
+    "aliases": [],
+    "category": "academic",
+    "osm_way_id": 31548751,
+    "access_node_id": 5780543010,
+    "access_note": "Mapped OSM footway beside the building; doorway not verified"
+  },
+  {
+    "id": "rowe",
+    "name": "John W. Rowe Center for Undergraduate Education",
+    "abbreviation": "ROWE",
+    "aliases": [],
+    "category": "academic",
+    "osm_way_id": 31549135,
+    "access_node_id": 6768413131,
+    "access_note": "Mapped OSM sidewalk beside the building; doorway not verified"
+  },
+  {
+    "id": "mrh",
+    "name": "Brien McMahon Residence Hall",
+    "abbreviation": "MRH",
+    "aliases": [],
+    "category": "residence",
+    "osm_way_id": 566415640,
+    "access_node_id": 5444367310,
+    "access_note": "Mapped OSM sidewalk beside the building; mapped doorway lies on a disconnected path spur"
+  },
+  {
+    "id": "northwest-dining",
+    "name": "Northwest Dining Hall",
+    "abbreviation": null,
+    "aliases": [],
+    "category": "dining",
+    "osm_way_id": 628639666,
+    "access_node_id": 5767014219,
+    "access_note": "Mapped OSM sidewalk beside the building; doorway not verified"
+  },
+  {
+    "id": "src",
+    "name": "Student Recreation Center",
+    "abbreviation": "SRC",
+    "aliases": [],
+    "category": "recreation",
+    "osm_way_id": 566462784,
+    "access_node_id": 7252155512,
+    "access_note": "Mapped OSM footway beside the building; mapped doorway lies on a disconnected path spur"
+  },
+  {
+    "id": "wcb",
+    "name": "Wilbur Cross Building",
+    "abbreviation": "WCB",
+    "aliases": [],
+    "category": "other",
+    "osm_way_id": 31529222,
+    "access_node_id": 5457412753,
+    "access_note": "Mapped OSM sidewalk beside the building; doorway not verified"
+  }
+]
